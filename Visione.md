@@ -28,4 +28,37 @@ Riepilogo conciso del destinatario del sistema, delle sue caratteristiche princi
 |||||
 ###Obiettivi a livello utente
 Gli utenti necessitano dei seguenti obiettivi: 
+# Tabella attore/ obiettivo
+|Attore| Obiettivo|
+|------|----------|
+|  fee    |   vdd       |
+|| |
+||            |
+|      |          |
+||     |          |
+| |     |
+|      |          |
+###Ambiente dell'utente
+##Descrizione generale del prodotto
 
+###Riepilogo dei vantaggi
+|Caratteristica di supporto| Vantaggi per le parti interessate|
+|------|----------|
+|  fee    |   vdd       |
+|| |
+||            |
+|      |          |
+||     |          |
+| |     |
+|      |          |
+
+###Ipotesi e dipendenze
+
+###Costo e determinazione del prezzo
+
+
+###Licenze e installazione
+
+##Riepilogo delle caratteristiche del sistema
+
+##Altri requisiti e vincoli 
