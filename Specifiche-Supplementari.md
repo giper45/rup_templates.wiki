@@ -1,46 +1,46 @@
-#Specifiche Supplementari
-##Cronologia revisioni
+# Specifiche Supplementari
+## Cronologia revisioni
 | Version | Data | Description | Author |
 |---------|------|-------------|--------|
 |   Bozza |      |             |        |
 
-##Introduzione
+## Introduzione
 
-##Funzionalità
+## Funzionalità
 (funzionalità comuni a cassi l'uso)
 
-##Usabilità
-###Fattori umani
-##Affidabilità
-###Ripristinabilità
-###Prestazioni
+## Usabilità
+### Fattori umani
+## Affidabilità
+### Ripristinabilità
+### Prestazioni
 
-##Sostenibilità
-###Adattabilità
+## Sostenibilità
+### Adattabilità
 
-###Configurabilità
+### Configurabilità
 
-##Vincoli di implementazione
+## Vincoli di implementazione
 
-##Componenti acquistati
+## Componenti acquistati
 
-##Componenti open-source
-
-
-##Interfacce
-###Hardware e interfacce significative
+## Componenti open-source
 
 
-###Interfacce software
+## Interfacce
+### Hardware e interfacce significative
 
-##Aspetti legali
 
-##Regole di dominio
+### Interfacce software
+
+## Aspetti legali
+
+## Regole di dominio
 | ID | Regola | Modificabilità | Sorgente |
 |---------|------|-------------|--------|
 |  R1 |      |             |        |
 
-##Informazioni nei domini di interesse
+## Informazioni nei domini di interesse
 
 
 
